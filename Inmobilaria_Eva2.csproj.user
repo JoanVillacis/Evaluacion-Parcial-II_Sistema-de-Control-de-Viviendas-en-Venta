@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Vistas\Agentes\frm_agregar_agente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vistas\Agentes\frm_editar_agente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vistas\Agentes\frm_listar_Agentes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vistas\Cliente\frm_agregar_cliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vistas\Cliente\frm_editar_cliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vistas\Cliente\frm_listar_clientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vistas\Contratos\frm_agregar_contrato.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vistas\Contratos\frm_editar_contrato.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vistas\Contratos\frm_listar_contratos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vistas\frm_login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vistas\Principal\frm_dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vistas\Viviendas\frm_agregar_vivienda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vistas\Viviendas\frm_editar_vivienda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vistas\Viviendas\frm_listar_viviendas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

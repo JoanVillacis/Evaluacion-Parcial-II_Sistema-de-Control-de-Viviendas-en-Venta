@@ -1,0 +1,30 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Inmobilaria_Eva2.Vistas.Contratos
+{
+    public partial class frm_editar_contrato : Form
+    {
+        public frm_editar_contrato()
+        {
+            InitializeComponent();
+        }
+
+        private void dgv_Agentes_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void frm_editar_contrato_Load(object sender, EventArgs e)
+        {
+
+        }
+    }
+}

@@ -1,0 +1,37 @@
+﻿
+using Inmobilaria_Eva2.Controles;
+
+namespace Inmobilaria_Eva2.Vistas.Agentes
+{
+    public partial class frm_listar_Agentes : Form
+    {
+        private readonly Agente_Controller _agente_Controller = new Agente_Controller();
+        public frm_listar_Agentes()
+        {
+            InitializeComponent();
+        }
+
+        private void btn_salir_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void btn_agregar_Click(object sender, EventArgs e)
+        {
+            var frm_agregar_Agente = new frm_agregar_agente();
+            frm_agregar_Agente.ShowDialog();
+        }
+
+        private void frm_listar_Agentes_Load(object sender, EventArgs e)
+        {
+            cargar_lista();
+        }
+        public void cargar_lista()
+        {
+            dgv_Agentes.DataSource = _agente_Controller.todos();
+            dgv_Agentes.ValueMenber = "AgenteId";
+            dgv_Agentes.DisplayMenber = "NombreCompleto";
+
+        }
+    }
+}

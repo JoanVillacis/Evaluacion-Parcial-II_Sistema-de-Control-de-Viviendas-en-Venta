@@ -1,0 +1,168 @@
+﻿using Inmobilaria_Eva2.Controles;
+using Inmobilaria_Eva2.Config;
+using Inmobilaria_Eva2.Modelos;
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Text.RegularExpressions;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Inmobilaria_Eva2.Vistas.Agentes
+{
+    public partial class frm_agregar_agente : Form
+    {
+        private readonly Agente_Controller _agente_Controller = new Agente_Controller();
+        public frm_agregar_agente()
+        {
+            InitializeComponent();
+        }
+
+        private void btn_Guardar_Click(object sender, EventArgs e)
+        {
+            if (!validaciones())
+            {
+                MessageBox.Show("Complete los campos para guardar el agente");
+                return;
+            }
+
+            var agente = new Agente_Model
+            {
+                Nombre = txt_Nombres.Text.Trim(),
+                Apellido = txt_Apellidos.Text.Trim(),
+                Codigo_Empleado = txt_Cedula.Text.Trim(), // reutilizamos cédula como código de empleado
+                Telefono_Contacto = txt_Telefono.Text.Trim(),
+                Esta_Activo = chk_Estado.Checked
+            };
+
+            var nuevo_agente = _agente_Controller.insertar(agente);
+            if (nuevo_agente != "ok")
+            {
+                MessageBox.Show(nuevo_agente);
+            }
+            else
+            {
+                // Si el usuario proporcionó un correo, intentamos crear el Login asociado
+                if (!string.IsNullOrWhiteSpace(txt_Correo.Text))
+                {
+                    // Verificar que el correo no exista en Logins
+                    if (_agente_Controller.Email_Existe(txt_Correo.Text.Trim()))
+                    {
+                        MessageBox.Show("El correo de acceso ya existe. No se creó el login asociado.");
+                    }
+                    else
+                    {
+                        try
+                        {
+                            using (var db = new sqlServer_dbcontext())
+                            {
+                                // Buscar agente insertado por Codigo_Empleado
+                                var agente_insertado = db.Agentes.FirstOrDefault(a => a.Codigo_Empleado == agente.Codigo_Empleado);
+                                if (agente_insertado != null)
+                                {
+                                    // Si existe un control txt_Contrasenia lo usamos; si no, generamos clave temporal
+                                    string clave_final;
+                                    var encontrado = this.Controls.Find("txt_Contrasenia", true).FirstOrDefault() as TextBox;
+                                    if (encontrado != null && !string.IsNullOrWhiteSpace(encontrado.Text))
+                                    {
+                                        clave_final = encontrado.Text.Trim();
+                                    }
+                                    else
+                                    {
+                                        clave_final = Guid.NewGuid().ToString().Substring(0,8);
+                                    }
+
+                                    var login = new Login_Model
+                                    {
+                                        Correo_Acceso = txt_Correo.Text.Trim(),
+                                        Clave = clave_final,
+                                        Rol_Permisos = "Agente",
+                                        Id_Agente = agente_insertado.Id
+                                    };
+                                    db.Logins.Add(login);
+                                    db.SaveChanges();
+                                    MessageBox.Show($"Agente guardado. Login creado con clave: {clave_final}");
+                                }
+                                else
+                                {
+                                    MessageBox.Show("Agente guardado, pero no se encontró el registro para crear el login.");
+                                }
+                            }
+                        }
+                        catch (Exception ex)
+                        {
+                            MessageBox.Show($"Agente guardado, pero ocurrió un error al crear el login: {ex.Message}");
+                        }
+                    }
+                }
+
+                if (string.IsNullOrWhiteSpace(txt_Correo.Text))
+                {
+                    MessageBox.Show("Agente guardado con éxito");
+                }
+
+                limpiar_cajas();
+                this.Close();
+            }
+        }
+
+        public bool validaciones()
+        {
+            if (string.IsNullOrWhiteSpace(txt_Nombres.Text) ||
+                string.IsNullOrWhiteSpace(txt_Apellidos.Text) ||
+                string.IsNullOrWhiteSpace(txt_Cedula.Text) ||
+                string.IsNullOrWhiteSpace(txt_Telefono.Text) ||
+                !chk_Estado.Checked)
+            {
+                return false;
+            }
+
+            // Si el usuario proporcionó correo, validar formato
+            if (!string.IsNullOrWhiteSpace(txt_Correo.Text))
+            {
+                bool ok = Regex.IsMatch(txt_Correo.Text,
+                    @"^[^@\s]+@[^@\s]+\.[^@\s]+$",
+                    RegexOptions.IgnoreCase);
+                if (!ok) return false;
+            }
+
+            return true;
+        }
+
+        public void limpiar_cajas()
+        {
+            txt_Nombres.Text = "";
+            txt_Apellidos.Text = "";
+            txt_Telefono.Text = "";
+            txt_Correo.Text = "";
+            txt_Cedula.Text = "";
+            chk_Estado.Checked = false;
+
+            // Limpiar contraseña si existe
+            var encontrado = this.Controls.Find("txt_Contrasenia", true).FirstOrDefault() as TextBox;
+            if (encontrado != null)
+            {
+                encontrado.Text = string.Empty;
+            }
+        }
+
+        private void txt_Correo_Leave(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txt_Correo.Text)) return;
+
+            bool ok = Regex.IsMatch(txt_Correo.Text,
+                @"^[^@\s]+@[^@\s]+\.[^@\s]+$",
+                RegexOptions.IgnoreCase);
+            if (!ok)
+            {
+                txt_Correo.Text = "";
+                txt_Correo.Focus();
+                MessageBox.Show("El correo no tiene un formato valido");
+            }
+        }
+    }
+}

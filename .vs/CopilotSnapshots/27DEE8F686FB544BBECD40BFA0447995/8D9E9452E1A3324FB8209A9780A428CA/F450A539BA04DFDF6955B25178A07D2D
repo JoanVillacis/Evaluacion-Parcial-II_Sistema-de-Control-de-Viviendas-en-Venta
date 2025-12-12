@@ -1,0 +1,24 @@
+﻿using Inmobilaria_Eva2.Vistas.Principal;
+
+namespace Inmobilaria_Eva2
+{
+    public partial class frm_login : Form
+    {
+        public frm_login()
+        {
+            InitializeComponent();
+        }
+
+        private void btn_Login_Click(object sender, EventArgs e)
+        {
+            var dash = new frm_dashboard();
+            dash.Show();
+            this.Hide();
+        }
+
+        private void btn_Cancelar_Click(object sender, EventArgs e)
+        {
+
+        }
+    }
+}

@@ -1,0 +1,7 @@
+﻿
+namespace Inmobilaria_Eva2.Controles
+{
+    public class Cliente_Controller
+    {
+    }
+}

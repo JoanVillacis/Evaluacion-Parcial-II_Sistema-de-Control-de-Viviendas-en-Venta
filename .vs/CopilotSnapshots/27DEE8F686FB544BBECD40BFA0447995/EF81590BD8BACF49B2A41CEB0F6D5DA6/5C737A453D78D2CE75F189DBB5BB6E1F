@@ -1,0 +1,87 @@
+﻿using Inmobilaria_Eva2.Controles;
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Text.RegularExpressions;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Inmobilaria_Eva2.Vistas.Agentes
+{
+    public partial class frm_agregar_agente : Form
+    {
+        private readonly Agente_Controller _agente_Controller = new Agente_Controller();
+        public frm_agregar_agente()
+        {
+            InitializeComponent();
+        }
+
+        private void btn_Guardar_Click(object sender, EventArgs e)
+        {
+            if (!validaciones())
+            {
+                MessageBox.Show("Complete los campos para guardar el agente");
+                return;
+            }
+        }
+        public bool validaciones()
+        {
+            if (txt_Nombres.Text.Trim() == "" || txt_Cedula.Text.Trim() == ""
+                || txt_Telefono.Text.Trim() == "" || txt_Apellidos.Text.Trim() == ""
+                || txt_Correo.Text.Trim() == "" || chk_Estado == false)
+            {
+                return false;
+            }
+            else
+            {
+                return true;
+            }
+            var agente = _agente_Controller.insertar
+            {
+                Nombre = txt_Nombres.Text.Trim(),
+                Apellido = txt_Apellidos.Text.Trim(),
+                Cedula = txt_Cedula.Text.Trim(),
+                Telefono = txt_Telefono.Text.Trim(),
+                Email = txt_Correo.Text.Trim(),
+                Direccion = txt_Dirrecion.Text.Trim(),
+                Estado = chk_Estado.Checked ? 1 : 0
+            });
+            var nuevo_agente = _agente_Controller.Insertar(agente);
+            if (nuevo_agente != "ok")
+            {
+                MessageBox.Show(nuevo_agente);
+            }
+            else
+            {
+                MessageBox.Show("Agente guardado con exito");
+                limpiar_cajas();
+                this.Close();
+            }
+        }
+        public void limpiar_cajas()
+        {
+            txt_Nombres.Text = "";
+            txt_Apellidos.Text = "";
+            txt_Telefono.Text = "";
+            txt_Correo.Text = "";
+            txt_Dirrecion.Text = "";
+        }
+
+        private void txt_Correo_Leave(object sender, EventArgs e)
+        {
+            bool ok = Regex.IsMatch(txt_Correo.Text,
+                @"^[^@\s]+@[^@\s]+\.[^@\s]+$",
+                RegexOptions.IgnoreCase);
+            if (!ok)
+            {
+                txt_Correo.Text = "";
+                txt_Correo.Focus();
+                MessageBox.Show("El correo no tiene un formato valido");
+            }
+        }
+    }
+}

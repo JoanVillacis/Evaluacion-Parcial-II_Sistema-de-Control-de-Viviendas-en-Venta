@@ -1,0 +1,113 @@
+﻿
+using Inmobilaria_Eva2.Config;
+using Inmobilaria_Eva2.Modelos;
+
+namespace Inmobilaria_Eva2.Controles
+{
+    public class Agente_Controller
+    {
+        private readonly sqlServer_dbcontext _Agente_Dbcontext = new sqlServer_dbcontext();
+        public List<Agente_Model> todos()
+        {
+            try
+            {
+                return _Agente_Dbcontext.Agentes.ToList();
+            }
+            catch (Exception ex)
+            {
+                var msg = ex.InnerException?.Message ?? ex.Message;
+                MessageBox.Show(msg, "Error al obtener agentes", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return new List<Agente_Model>();
+            }
+        }
+        public Agente_Model uno(int id)
+        {
+            try
+            {
+                return _Agente_Dbcontext.Agentes.FirstOrDefault(a => a.Id == id);
+            }
+            catch (Exception ex)
+            {
+                var msg = ex.InnerException?.Message ?? ex.Message;
+                MessageBox.Show(msg, "Error al obtener agente", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return null;
+            }
+        }
+        public string insertar(Agente_Model agente)
+        {
+            if (agente == null)
+            {
+                return "Debe completar las cajas de texto para guardar al agente";
+            }
+            else
+            {
+                try
+                {
+                    _Agente_Dbcontext.Agentes.Add(agente);
+                    _Agente_Dbcontext.SaveChanges();
+                    return "ok";
+                }
+                catch (Exception ex)
+                {
+                    var msg = ex.InnerException?.Message ?? ex.Message;
+                    return msg;
+                }
+            }
+        }
+        public string actualizar(Agente_Model agente)
+        {
+            if (agente == null)
+            {
+                return "Debe completar las cajas de texto para actualizar al agente";
+            }
+            else
+            {
+                try
+                {
+                    _Agente_Dbcontext.Agentes.Update(agente);
+                    _Agente_Dbcontext.SaveChanges();
+                    return "ok";
+                }
+                catch (Exception ex)
+                {
+                    var msg = ex.InnerException?.Message ?? ex.Message;
+                    return msg;
+                }
+            }
+        }
+        public string eliminar(int id)
+        {
+            try
+            {
+                var agente = _Agente_Dbcontext.Agentes.FirstOrDefault(a => a.Id == id);
+                if (agente == null)
+                {
+                    return "Agente no encontrado";
+                }
+                bool tiene_Contratos_Activos = _Agente_Dbcontext.Contratos.Any(c => c.Id_Agente == id && c.Estado == "Activo");
+                if (tiene_Contratos_Activos)
+                {
+                    return "No se puede eliminar el agente porque tiene contratos activos asociados. Cierre o reasigne los contratos primero.";
+                }
+                _Agente_Dbcontext.Agentes.Estado = false;
+            }
+            catch (Exception ex)
+            {
+                var msg = ex.InnerException?.Message ?? ex.Message;
+                return msg;
+            }
+        }
+        public bool Email_Existe(string email)
+        {
+            try
+            {
+                return _Agente_Dbcontext.Agentes.Any(a => a.Correo_Corporativo == email);
+            }
+            catch (Exception ex)
+            {
+                var msg = ex.InnerException?.Message ?? ex.Message;
+                MessageBox.Show(msg, "Error al verificar correo electrónico", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return false;
+            }
+        }
+}

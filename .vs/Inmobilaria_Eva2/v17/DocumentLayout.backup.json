@@ -1,0 +1,298 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 8\\inmobilaria_eva2\\vistas\\contratos\\frm_editar_contrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|solutionrelative:vistas\\contratos\\frm_editar_contrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 8\\inmobilaria_eva2\\controles\\agente_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|solutionrelative:controles\\agente_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 8\\inmobilaria_eva2\\vistas\\principal\\frm_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|solutionrelative:vistas\\principal\\frm_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 8\\inmobilaria_eva2\\vistas\\contratos\\frm_editar_contrato.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|solutionrelative:vistas\\contratos\\frm_editar_contrato.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 8\\inmobilaria_eva2\\vistas\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|solutionrelative:vistas\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 8\\inmobilaria_eva2\\vistas\\contratos\\frm_agregar_contrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|solutionrelative:vistas\\contratos\\frm_agregar_contrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 8\\inmobilaria_eva2\\vistas\\contratos\\frm_editar_contrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|solutionrelative:vistas\\contratos\\frm_editar_contrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 8\\inmobilaria_eva2\\vistas\\contratos\\frm_agregar_contrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|solutionrelative:vistas\\contratos\\frm_agregar_contrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 8\\inmobilaria_eva2\\vistas\\contratos\\frm_listar_contratos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|solutionrelative:vistas\\contratos\\frm_listar_contratos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 8\\inmobilaria_eva2\\vistas\\contratos\\frm_listar_contratos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|solutionrelative:vistas\\contratos\\frm_listar_contratos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 8\\inmobilaria_eva2\\vistas\\principal\\frm_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|solutionrelative:vistas\\principal\\frm_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 8\\inmobilaria_eva2\\vistas\\contratos\\frm_agregar_contrato.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|solutionrelative:vistas\\contratos\\frm_agregar_contrato.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 8\\inmobilaria_eva2\\controles\\contrato_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|solutionrelative:controles\\contrato_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 8\\inmobilaria_eva2\\vistas\\viviendas\\frm_agregar_vivienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|solutionrelative:vistas\\viviendas\\frm_agregar_vivienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 8\\inmobilaria_eva2\\controles\\login_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9704044-6515-442D-A202-58601277A6C3}|Inmobilaria_Eva2.csproj|solutionrelative:controles\\login_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login_Controller.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Controles\\Login_Controller.cs",
+              "RelativeDocumentMoniker": "Controles\\Login_Controller.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Controles\\Login_Controller.cs",
+              "RelativeToolTip": "Controles\\Login_Controller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:12:17.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Agente_Controller.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Controles\\Agente_Controller.cs",
+              "RelativeDocumentMoniker": "Controles\\Agente_Controller.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Controles\\Agente_Controller.cs",
+              "RelativeToolTip": "Controles\\Agente_Controller.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAuwKwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:11:16.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frm_login.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\frm_login.cs",
+              "RelativeDocumentMoniker": "Vistas\\frm_login.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\frm_login.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\\frm_login.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:00:24.529Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frm_agregar_contrato.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_agregar_contrato.cs",
+              "RelativeDocumentMoniker": "Vistas\\Contratos\\frm_agregar_contrato.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_agregar_contrato.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\\Contratos\\frm_agregar_contrato.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:25:29.629Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frm_editar_contrato.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_editar_contrato.cs",
+              "RelativeDocumentMoniker": "Vistas\\Contratos\\frm_editar_contrato.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_editar_contrato.cs",
+              "RelativeToolTip": "Vistas\\Contratos\\frm_editar_contrato.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAuwNkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:25:23.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frm_editar_contrato.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_editar_contrato.Designer.cs",
+              "RelativeDocumentMoniker": "Vistas\\Contratos\\frm_editar_contrato.Designer.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_editar_contrato.Designer.cs",
+              "RelativeToolTip": "Vistas\\Contratos\\frm_editar_contrato.Designer.cs",
+              "ViewState": "AgIAABsBAAAAAAAAAAAAAC8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:20:31.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frm_dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Principal\\frm_dashboard.cs",
+              "RelativeDocumentMoniker": "Vistas\\Principal\\frm_dashboard.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Principal\\frm_dashboard.cs",
+              "RelativeToolTip": "Vistas\\Principal\\frm_dashboard.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAiwGIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:14:02.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frm_dashboard.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Principal\\frm_dashboard.cs",
+              "RelativeDocumentMoniker": "Vistas\\Principal\\frm_dashboard.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Principal\\frm_dashboard.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\\Principal\\frm_dashboard.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:13:47.787Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frm_agregar_vivienda.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Viviendas\\frm_agregar_vivienda.cs",
+              "RelativeDocumentMoniker": "Vistas\\Viviendas\\frm_agregar_vivienda.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Viviendas\\frm_agregar_vivienda.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\\Viviendas\\frm_agregar_vivienda.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:01:26.443Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frm_editar_contrato.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_editar_contrato.cs",
+              "RelativeDocumentMoniker": "Vistas\\Contratos\\frm_editar_contrato.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_editar_contrato.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\\Contratos\\frm_editar_contrato.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T02:56:26.934Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frm_listar_contratos.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_listar_contratos.cs",
+              "RelativeDocumentMoniker": "Vistas\\Contratos\\frm_listar_contratos.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_listar_contratos.cs",
+              "RelativeToolTip": "Vistas\\Contratos\\frm_listar_contratos.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T02:53:34.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Contrato_Controller.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Controles\\Contrato_Controller.cs",
+              "RelativeDocumentMoniker": "Controles\\Contrato_Controller.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Controles\\Contrato_Controller.cs",
+              "RelativeToolTip": "Controles\\Contrato_Controller.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T02:52:59.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frm_listar_contratos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_listar_contratos.cs",
+              "RelativeDocumentMoniker": "Vistas\\Contratos\\frm_listar_contratos.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_listar_contratos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\\Contratos\\frm_listar_contratos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T02:52:33.391Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "324b046c-70ec-440d-8d33-09d267974ccf",
+        "Display": 1,
+        "X": 789,
+        "Y": 368,
+        "Width": 1173,
+        "Height": 594,
+        "WindowState": 2
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frm_agregar_contrato.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_agregar_contrato.Designer.cs",
+              "RelativeDocumentMoniker": "Vistas\\Contratos\\frm_agregar_contrato.Designer.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_agregar_contrato.Designer.cs",
+              "RelativeToolTip": "Vistas\\Contratos\\frm_agregar_contrato.Designer.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAqwEQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:25:06.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frm_agregar_contrato.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_agregar_contrato.cs",
+              "RelativeDocumentMoniker": "Vistas\\Contratos\\frm_agregar_contrato.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 8\\Inmobilaria_Eva2\\Vistas\\Contratos\\frm_agregar_contrato.cs",
+              "RelativeToolTip": "Vistas\\Contratos\\frm_agregar_contrato.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAwwL4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:24:35.778Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

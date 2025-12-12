@@ -1,0 +1,84 @@
+﻿using Inmobilaria_Eva2.Controles;
+using Inmobilaria_Eva2.Modelos;
+using System;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace Inmobilaria_Eva2.Vistas.Contratos
+{
+    public partial class frm_editar_contrato : Form
+    {
+        private readonly Contrato_Controller _contrato_Controller = new Contrato_Controller();
+        private readonly Cliente_Controller _cliente_Controller = new Cliente_Controller();
+        private readonly Vivienda_Controller _vivienda_Controller = new Vivienda_Controller();
+        private int _id;
+
+        public frm_editar_contrato()
+        {
+            InitializeComponent();
+        }
+
+        public frm_editar_contrato(int id) : this()
+        {
+            _id = id;
+            Cargar_Contrato();
+        }
+
+        private void Cargar_Contrato()
+        {
+            try
+            {
+                var contrato = _contrato_Controller.uno(_id);
+                if (contrato == null)
+                {
+                    MessageBox.Show("Contrato no encontrado", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    this.Close();
+                    return;
+                }
+
+                // Cargar agentes
+                using var db = new Inmobilaria_Eva2.Config.sqlServer_dbcontext();
+                var agentes = db.Agentes.AsNoTracking().Where(a => a.Esta_Activo).Select(a => new { a.Id, NombreCompleto = a.Nombre + " " + a.Apellido }).ToList();
+                cmb_Agente.DisplayMember = "NombreCompleto";
+                cmb_Agente.ValueMember = "Id";
+                cmb_Agente.DataSource = agentes;
+                cmb_Agente.SelectedValue = contrato.Id_Agente;
+
+                // Cargar listas
+                var clientes = _cliente_Controller.todos();
+                var clientesDisplay = clientes.Select(c => new { c.Id, Display = $"{c.Nombre} {c.Apellido} | {c.Numero_Identidad} | {c.Correo_Personal}" }).ToList();
+                lst_lista_clientes.DataSource = clientesDisplay;
+                lst_lista_clientes.DisplayMember = "Display";
+                lst_lista_clientes.ValueMember = "Id";
+                lst_lista_clientes.SelectedValue = contrato.Id_Cliente;
+                txt_Clliente.Text = clientes.FirstOrDefault(c => c.Id == contrato.Id_Cliente)?.Nombre + " " + clientes.FirstOrDefault(c => c.Id == contrato.Id_Cliente)?.Apellido;
+
+                var viviendas = _vivienda_Controller.todos();
+                var viviendasDisplay = viviendas.Select(v => new { v.Id, Display = $"{v.Direccion_Inmueble} | {v.Precio_Venta:C} | {v.Metros_Cuadrados} m2 | {v.Descripcion_Detallada}" }).ToList();
+                lst_lista_viviendas.DataSource = viviendasDisplay;
+                lst_lista_viviendas.DisplayMember = "Display";
+                lst_lista_viviendas.ValueMember = "Id";
+                lst_lista_viviendas.SelectedValue = contrato.Id_Vivienda;
+                txt_Vivienda.Text = viviendas.FirstOrDefault(v => v.Id == contrato.Id_Vivienda)?.Descripcion_Detallada;
+
+                txt_Fecha_Venta.Text = contrato.Fecha_Firma.ToString("yyyy-MM-dd");
+                txt_Monto_Final.Text = contrato.Monto_Acordado.ToString();
+                txt_Observaciones.Text = contrato.Observaciones_Venta;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error al cargar contrato: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void dgv_Agentes_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void frm_editar_contrato_Load(object sender, EventArgs e)
+        {
+
+        }
+    }
+}
